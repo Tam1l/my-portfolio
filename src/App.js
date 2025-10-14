@@ -72,7 +72,7 @@ export default function App() {
       {/* Contact Section */}
       <section className="contact" id="contact">
         <h2>Contact Me</h2>
-        <p>📧 selvantamil2629@gmail.com</p>
+        <p>📧 tamilselvanswe@gmail.com</p>
         <p>📞 +91 90420 34341</p>
         <a href="https://github.com/Tam1l" target="_blank" rel="noreferrer">
           GitHub Profile →
